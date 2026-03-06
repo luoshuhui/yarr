@@ -1,4 +1,8 @@
 # yarr
+在原有的基础上，增加了
+1，订阅的多级目录管理
+2，BYOK的ai总结
+3，BYOK的ai翻译，以及google和微软翻译
 
 **yarr** (yet another rss reader) is a web-based feed aggregator which can be used both
 as a desktop application and a personal self-hosted server.
